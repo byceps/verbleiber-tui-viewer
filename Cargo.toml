@@ -1,0 +1,25 @@
+[package]
+name = "verbleiber-tui-viewer"
+version = "0.1.0-dev"
+description = "TUI viewer for Verbleiber whereabouts and statuses"
+edition = "2024"
+rust-version = "1.95.0"
+readme = "README.md"
+license = "MIT"
+keywords = ["presence"]
+
+[dependencies]
+anyhow = "1.0.102"
+clap = { version = "4.6.1", default-features = false, features = ["derive", "error-context", "help", "std", "usage"] }
+crossterm = "0.29.0"
+jiff = { version = "0.2.24", features = ["serde"] }
+ratatui = { version = "0.30.0", default-features = false, features = ["crossterm"] }
+serde = { version = "1.0.228", features = ["derive"] }
+toml = "1.1.2"
+ureq = { version = "3.3.0", features = ["json"] }
+
+[profile.release]
+codegen-units = 1
+lto = true
+opt-level = "s"
+strip = true
