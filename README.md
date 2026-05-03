@@ -8,7 +8,7 @@ A text user interface (TUI) to display whereabouts statuses as reported by the
 ## Usage
 
 Create a configuration file based on the provided example
-([`config_example.toml`](./config_example.toml) and adjust as necessary.
+([`config_example.toml`](./config_example.toml)) and adjust as necessary.
 
 Start the application:
 
